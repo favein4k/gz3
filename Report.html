@@ -1,0 +1,213 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report</title>
+</head>
+<body>
+
+    <style>
+
+    body{ 
+        background-image: url(https://media.istockphoto.com/id/1482432255/vector/abstract-blurred-gradient-background-colours-with-dynamic-effect.jpg?s=612x612&w=0&k=20&c=kDv1ghzwkOWyNjg-o5qe32zdd0Pt0YDdnETM1dMA8IA=);
+         background-size: 150%, 100%;
+        
+        }
+
+
+    .homepageh1{
+            color: black;
+            margin-left: -10%;
+            font-size: 35px;
+            font-family: 'Times New Roman', Times, serif;
+        }    
+
+     nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10%;
+    border-radius: 20px;
+    background: rgb(255, 255, 255);
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 10px 10px  rgba(0,0,0,0.4);
+
+    top: 0;
+    
+    
+    
+}
+
+    nav h1 {
+    color: black;
+    margin-left: -10%;
+    font-size: 35px;
+    
+}
+
+nav ul {
+    margin-top: 30px;
+    margin-left: 70%;
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    transition: 0.3;
+}
+
+
+nav a {
+    text-decoration: none;
+    font-size: 25px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: black;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color:  rgb(129, 129, 129);
+}    
+        
+
+    .overallbg{
+        background-color: rgb(168, 168, 168);
+        height: 500px;
+        width: 400px;
+        padding: 2px;
+        padding-top: 20px;
+        border-radius: 30px;
+        margin-top: 140px;
+        margin-left: 170px;
+
+    }    
+
+    h1{
+        text-align: center;
+        color: white;
+        font-size: 35px;
+        font-weight: bold;
+
+    }
+
+    
+    .done{
+        background-color: rgb(34, 126, 255);
+        color: white;
+        border: none;
+        border-radius: 20px;
+        width: 220px;
+        height: 50px;
+           
+    }
+
+    .done:hover{
+        opacity: 0.6;
+    }
+
+    .donediv{
+        text-align: center;
+        margin-top: 50px;
+    }
+
+  
+   .username{
+        height: 30px;
+        width: 300px;
+        border-radius: 10px;
+        border: none;
+        margin-top: 30px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+   .password{
+        height: 30px;
+        width: 300px;
+        border-radius: 10px;
+        border: none;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .inputdiv{
+        text-align: center;
+    }
+
+    .overallbg2{
+        background-color: rgb(168, 168, 168);
+        height: 500px;
+        width: 400px;
+        padding: 2px;
+        padding-top: 20px;
+        border-radius: 30px;
+        margin-top: -520px;
+        margin-left: 900px;
+       
+    }    
+
+    </style>
+
+ <nav>
+    <a href="./Group project Z3.html" class="homepageh1">
+        <h1 id="login">FINDME</h1>
+    </a>
+    
+    <ul>
+        <li><a href="./Report.html" class="menu">REPORT</a></li>
+        <li><a href="./Listings.html" class="menu">LISTINGS</a></li>
+        <li><a href="./Contact me.html" class="menu">CONTACT</a></li>
+    </ul>
+</nav>
+
+    <div class="overallbg">
+
+        <div class="h1div">
+                <h1>
+                     REPORT LOST ITEM
+                </h1>
+                 
+        </div>
+       
+        <div class="inputdiv">
+            <input type="text" placeholder="Your name" class="username" required>
+            <input type="text" placeholder="Matric No" class="password" required>
+            <input type="text" placeholder="Lost item" class="password" required>
+            <input type="date" placeholder="Lost item" class="password" required>
+            <input type="time"  placeholder="Lost item" class="password" >
+        </div>
+            
+
+            <div class="donediv">
+                <a href="./Successful.html"><button type="submit" class="done">Done</button></a>
+             </div>
+           
+          
+    </div>
+
+    <div class="overallbg2">
+
+        <div class="h1div">
+                 <h1>
+                     REPORT FOUND ITEM
+                </h1>
+        </div>
+       
+        <div class="inputdiv">
+            <input type="text" placeholder="Your name" class="username" required>
+            <input type="tel" placeholder="Matric No" class="password" required>
+            <input type="text" placeholder="Found item" class="password" required>
+            <input type="date"  class="password" required>
+            <input type="time"  placeholder="Lost item" class="password" >
+        </div>
+            
+
+            <div class="donediv">
+                <a href="./Successful.html"><button type="submit" class="done">Done</button></a>
+             </div>
+           
+          
+    </div>
+
+   
+
+</body>
+</html>

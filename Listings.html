@@ -1,0 +1,297 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Lost and Found</title>
+    <title>Listings</title>
+</head>
+<body>
+
+    <style>
+
+body{background-image: url(https://media.istockphoto.com/id/1482432255/vector/abstract-blurred-gradient-background-colours-with-dynamic-effect.jpg?s=612x612&w=0&k=20&c=kDv1ghzwkOWyNjg-o5qe32zdd0Pt0YDdnETM1dMA8IA=);
+    background-size: cover;
+    
+    }
+
+html{
+        scroll-behavior: smooth;
+    }
+
+     nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10%;
+    border-radius: 20px;
+    background: rgb(255, 255, 255);
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 10px 10px  rgba(0,0,0,0.4);
+
+    top: 0;
+    
+    
+    
+}
+
+.homepageh1{
+            color: black;
+            margin-left: -10%;
+            font-size: 35px;
+            font-family: 'Times New Roman', Times, serif;
+        }   
+
+    nav h1 {
+    color: black;
+    margin-left: -10%;
+    font-size: 35px;
+    
+}
+
+nav ul {
+    margin-top: 30px;
+    margin-left: 70%;
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    transition: 0.3;
+}
+
+
+nav a {
+    text-decoration: none;
+    font-size: 25px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: black;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color:  rgb(129, 129, 129);
+}    
+
+.listings{
+        color: white;
+        text-align: center;
+        margin-top: 70px;
+        font-size: 50px;
+    }
+
+.cards {
+   display: flex;
+   flex-direction: row;
+   margin-top: -30px;
+   padding: 70px;
+   width: auto;
+    gap: 25px;
+}
+
+.card {
+     background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    height: 500px;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card a{
+    text-decoration: none;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    color: white;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.card h3{
+    color: white;
+    text-align: center;
+}
+
+.h1tagimg{
+    height: 50px;
+    width: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: white;
+    
+
+}
+
+
+
+.btt{
+    text-align: center;
+    position: sticky;
+    bottom: 0px;
+}
+
+
+
+    </style>
+
+<nav>
+    <a href="./Group project Z3.html" class="homepageh1">
+        <h1 id="login">FINDME</h1>
+    </a>
+    
+    <ul>
+        <li><a href="./Report.html" class="menu">REPORT</a></li>
+        <li><a href="./Listings.html" class="menu">LISTINGS</a></li>
+        <li><a href="./Contact me.html" class="menu">CONTACT</a></li>
+    </ul>
+</nav>
+
+<h1 class="listings">
+    LISTINGS
+</h1>
+
+<!-- Cards 1 -->
+
+    <div class="cards">
+        
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://pbs.twimg.com/media/EfNjsY8WsAEAvS0.jpg">
+            <h3>ID Card</h3>
+            <p>School ID card, Come and claim your lost item!</p>
+            </a>    
+        </div>
+            
+            
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://www.nairaland.com/attachments/11660723_20200603211250_jpega6206784fa24a6ec097bc4f8998d0f47">
+            <h3>iPhone 6</h3>
+            <p>Apple's iPhone 6 Grey, Come and claim your lost item!</p>
+            </a>
+            
+        </div>
+        
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://res.cloudinary.com/kusnap/image/upload/v1721979988/mobile_test/ovahukjknfrfiwmn1p1g.jpg">
+            <h3>Wrist Watch</h3>
+            <p>G - Shock Red, Come and claim your lost item!</p>
+            </a>   
+        </div>
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://gadget.com.ng/wp-content/uploads/2025/12/IMG_8157-scaled.jpg">
+            <h3>iPhone 16</h3>
+            <p>iPhone 16 Light Green, Come and claim your lost item!</p>
+            </a>
+        </div>
+
+    
+        
+    </div>        
+
+    <!-- Cards 2 -->
+
+    <div class="cards">
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://cdn.allafrica.com/download/pic/main/main/csiid/00440177:b30c10b0f14d28adbab899181e70c4fc:arc614x376:w735:us1.jpg">
+            <h3>School Receipt</h3>
+            <p>Payment Receipt, Come and claim your lost item!</p>
+            </a>    
+        </div>
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://okriks.com/wp-content/uploads/2022/04/BAG-43-448x448.jpg">
+            <h3>School Bag</h3>
+            <p>School Bag Green & Blue, Come and claim your lost item!</p>
+            </a>
+        </div>
+        
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://okriks.com/wp-content/uploads/2022/04/BAG-64-448x448.jpg">
+            <h3>School Bag</h3>
+            <p>School Bag Green, Come and claim your lost item!</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://scontent.flos2-2.fna.fbcdn.net/v/t1.6435-9/97395343_115314546845020_2779550259552976896_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=0327a3&_nc_ohc=h5CvBee_JZIQ7kNvwFHflnK&_nc_oc=AdpNNNonO6CBFqQy7xywQhWxDBBpDukEbANUe85tjkDZIylrpFlQMjgtLbI1qS1VGqc&_nc_zt=23&_nc_ht=scontent.flos2-2.fna&_nc_gid=rY_11cV4JxN9XoHEqG8WZA&_nc_ss=7a389&oh=00_Af0RsjiuaJOWCb_TW8Z4htAvKqqoHlFVUoWhTAkjD9qU-A&oe=6A060B2A">
+            <h3>Purse</h3>
+            <p>Purse Gold, Come and claim your lost item!</p>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Cards 3 -->
+
+    <div class="cards">
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://zimcompass.ap-south-1.linodeobjects.com/zimcompass-product_036c638664507770966341.jpg">
+            <h3>Key</h3>
+            <p>Key Silver, Come and claim your lost item!</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://m.media-amazon.com/images/I/61unjYzEIaL._AC_SL1210_.jpg">
+            <h3>Car Key</h3>
+            <p>Car Key, Come and claim your lost item!</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://dodptt9f4zk9h.cloudfront.net/stores/91631/products/1025dddea0f643b6dc6b1e7dfea2e4ce1eecd8b6.jpeg">
+            <h3>Rechargeable Fan</h3>
+            <p>Fan White & Gold, Come and claim your lost item!</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="./Report.html">
+            <img src="https://www.nairaland.com/attachments/18488343_image_jpeg9f360c5ab7736510df54c882e9dbf188">
+            <h3>Power bank</h3>
+            <p>Itel powerbank, Come and claim your lost item!</p>
+            </a>
+        </div>
+
+    </div>
+
+   
+<div class="btt">
+        <a href="#login" ><button class="h1tagimg"><i class="fa fa-arrow-up" aria-hidden="true"></i></button></a>
+    </div>    
+
+
+</body>
+</html>
